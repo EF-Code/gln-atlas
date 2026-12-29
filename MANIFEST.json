@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 4087,
-    "sha256": "fd0ae0cb9dd5b8ac413cbbdb19d1bfbc7d2c06d339abab6bc9ee5af4e7061966"
+    "bytes": 4294,
+    "sha256": "d264d6c828568d668a9a61d940f60fd25a76e94814a6beef8728122d6ab8d32d"
   },
   "LICENSE": {
     "bytes": 11358,
@@ -14,6 +14,10 @@
   "SEMANTIC_AUDIT.md": {
     "bytes": 10403,
     "sha256": "5a2c9c720eae49ce17d396d2d3d3cde778ae2ca24059298fe895e5c3cbf85248"
+  },
+  "EXPORT_DEPENDENCIES.md": {
+    "bytes": 4397,
+    "sha256": "c489d71ece6c558e3d9b6c01e32ce7df9e5b6a794fc50635aecc7a7b4bcb213f"
   },
   "atlas.py": {
     "bytes": 7068,
@@ -31,6 +35,18 @@
     "bytes": 2330,
     "sha256": "19742354c86a05a47556eb276c40a4667ef4529a493d6823ed5faf154f083efa"
   },
+  "export_graph.py": {
+    "bytes": 11280,
+    "sha256": "b9a3c4065a4900466e6239a388e151aa7e81f43b57d8bfb300d9c24839318212"
+  },
+  "benchmark_export_graph.py": {
+    "bytes": 1818,
+    "sha256": "9e2f7441e57edd420a48794bfd5b2ca34179be3640bceac3563bdd1b847a26b3"
+  },
+  "benchmark-export-graph.json": {
+    "bytes": 264,
+    "sha256": "d92920e7078328fa737d573f07a0256e7241842f6ba699d1f42809b518be3a16"
+  },
   "tests/test_atlas.py": {
     "bytes": 2408,
     "sha256": "4cf556a8c8a228fac33ea449088300d573c2177db3e4a1f961381fdc44082fc8"
@@ -38,6 +54,18 @@
   "tests/test_challenge_index.py": {
     "bytes": 3056,
     "sha256": "396c7ec027f3dd93f6c72ca0480847d10ae4e02d484278787870abc382615f8c"
+  },
+  "tests/test_export_graph.py": {
+    "bytes": 4951,
+    "sha256": "156ffc559c2645f4f0b4bfcfe069bb55621e7853be4f6f61ad5ec469fb404c92"
+  },
+  "tests/fixtures/ATTRIBUTION.md": {
+    "bytes": 519,
+    "sha256": "6315d649ecbb04608c734b8639ab44073d4b20093fdead46be3d588b3844fd2f"
+  },
+  "tests/fixtures/Nat.add_succ.ndjson": {
+    "bytes": 32437,
+    "sha256": "4ef6d64908b3b120c23fb383eea6a56b059efc51c87b01b39d1427e4e39bf49b"
   },
   "generated/ATLAS.md": {
     "bytes": 9575,
@@ -56,8 +84,8 @@
     "sha256": "93f052bc797767bfcfb0417ab05e28e44b0951dd52585a662b48a8c854d577a8"
   },
   "audit.log": {
-    "bytes": 1623,
-    "sha256": "7516c81a6c430cbb30a85112b2cb37198a8ba7b4925a90cf699270a6dba2ffda"
+    "bytes": 2031,
+    "sha256": "fb041e64837ac172e3f70531298a7a8bf58e04648c7fb496281b52568ea13dd8"
   },
   ".gitignore": {
     "bytes": 64,

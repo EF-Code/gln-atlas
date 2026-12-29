@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "expression_nodes": 1000000,
+  "source_bytes": 41777998,
+  "expression_index_bytes": 25000000,
+  "sqlite_bytes": 24576,
+  "index_seconds": 7.295,
+  "closure_seconds": 0.979,
+  "peak_RSS_KiB_linux": 37924,
+  "verified_reachability": true
+}

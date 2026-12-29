@@ -9,12 +9,13 @@ The upstream repository contains a challenge, a solution and a comparator manife
 - [Definition crosswalk](generated/DEFINITION_CROSSWALK.md)
 - [Compressed declaration and reference index](generated/challenge-index.json.gz)
 - [Initial semantic-alignment review](SEMANTIC_AUDIT.md)
+- [Disk-backed elaborated export dependency inspector](EXPORT_DEPENDENCIES.md)
 - [Worked RH statement and proof-entry trace](RH_CASE_STUDY.md)
 - [Independent verification by Andrew Sutherland](https://math.mit.edu/~drew/gln/)
 
 ## Initial result
 
-All **29/29** headline declaration signatures match their challenge text after whitespace normalization. The comparator manifest lists 3,858 declarations; 3,829 are not covered by this headline index. The full flattened challenge is now indexed: **5,230 named source declarations**, 3,073 balanced scope openings/closings, 2,608 lexical reference candidates, and 276/298 dotted headline signature candidates located. The remaining 22 are explicitly listed, not guessed. Sixteen regression and negative-control tests pass. Source files are pinned by their Git blob hashes and the upstream commit. The worked RH trace locates a direct reference to Mathlib's ordinary Riemann hypothesis and several connective Lean theorems.
+All **29/29** headline declaration signatures match their challenge text after whitespace normalization. The comparator manifest lists 3,858 declarations; 3,829 are not covered by this headline index. The full flattened challenge is now indexed: **5,230 named source declarations**, 3,073 balanced scope openings/closings, 2,608 lexical reference candidates, and 276/298 dotted headline signature candidates located. The remaining 22 are explicitly listed, not guessed. Twenty regression and negative-control tests pass. A distinct disk-backed inspector reads Lean NDJSON exports, independently cross-checks the published `Nat.add_succ` fixture, and passes a one-million-expression synthetic reachability benchmark. Source files are pinned by their Git blob hashes and the upstream commit. The worked RH trace locates a direct reference to Mathlib's ordinary Riemann hypothesis and several connective Lean theorems.
 
 ## Reproduction
 
@@ -45,6 +46,6 @@ The neighborhood command follows source-level qualified-name candidates with exp
 - Manifest membership is not itself a proof. The solution body has no literal placeholder in the inspected headline declaration; the entire transitive dependency closure is outside this tool's scope.
 - Name references are **lexical candidates**. They can include projections and local qualifiers, and miss implicit instances, unfolded definitions, tactic-generated terms and unqualified constants.
 - A semantic crosswalk for the non-Mathlib conjectures must identify precise classical statements and hypotheses and seek domain-expert review.
-- The future technical goal is a declaration-level graph from elaborated exports, with reproducible dependency closures and a source trace for each claimed result. The installed dependency graph, not heuristic name extraction, would be the basis of any semantic-audit workflow.
+- The export inspector now computes syntactic declaration closures from supported NDJSON records. Full production testing on the actual GLₙ export and semantic alignment for its formal definitions remain open.
 
 Upstream source: constantterm/gln, Apache-2.0. The link index includes source-derived names and locations, not redistributed upstream Lean files. This companion uses the Apache-2.0 license.
