@@ -6,12 +6,15 @@ The upstream repository contains a challenge, a solution and a comparator manife
 
 - [Readable theorem index](generated/ATLAS.md)
 - [Machine-readable index](generated/atlas.json)
+- [Definition crosswalk](generated/DEFINITION_CROSSWALK.md)
+- [Compressed declaration and reference index](generated/challenge-index.json.gz)
+- [Initial semantic-alignment review](SEMANTIC_AUDIT.md)
 - [Worked RH statement and proof-entry trace](RH_CASE_STUDY.md)
 - [Independent verification by Andrew Sutherland](https://math.mit.edu/~drew/gln/)
 
 ## Initial result
 
-All **29/29** headline declaration signatures match their challenge text after whitespace normalization. The comparator manifest lists 3,858 declarations; 3,829 are not covered by this headline index. Eight regression and negative-control tests pass. Source files are pinned by their Git blob hashes and the upstream commit. The worked RH trace locates a direct reference to Mathlib's ordinary Riemann hypothesis and several connective Lean theorems.
+All **29/29** headline declaration signatures match their challenge text after whitespace normalization. The comparator manifest lists 3,858 declarations; 3,829 are not covered by this headline index. The full flattened challenge is now indexed: **5,230 named source declarations**, 3,073 balanced scope openings/closings, 2,608 lexical reference candidates, and 276/298 dotted headline signature candidates located. The remaining 22 are explicitly listed, not guessed. Sixteen regression and negative-control tests pass. Source files are pinned by their Git blob hashes and the upstream commit. The worked RH trace locates a direct reference to Mathlib's ordinary Riemann hypothesis and several connective Lean theorems.
 
 ## Reproduction
 
@@ -20,10 +23,21 @@ Python 3.10+ (standard library only). No Lean build is required. Use an existing
 ```sh
 python fetch_sources.py upstream
 python atlas.py upstream --out generated
+python challenge_index.py upstream --out generated
 GLN_SOURCE_DIR=upstream PYTHONPATH=. python -m unittest discover -s tests -v
 ```
 
 The source fetcher verifies the Git blob identity of every file; it refuses to overwrite an existing mismatched file. A network connection is needed only for the optional fetch step.
+
+## Explore the index offline
+
+```sh
+python explore.py search Ramanujan
+python explore.py show MainClauses.ArithmeticGeometry.Model.Ramanujan
+python explore.py neighborhood Results.ramanujan_selberg --depth 3 --limit 100
+```
+
+The neighborhood command follows source-level qualified-name candidates with explicit depth/node limits and truncation reporting. It is not a formal dependency closure.
 
 ## Limits and next steps
 

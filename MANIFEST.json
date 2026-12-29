@@ -1,7 +1,7 @@
 {
   "README.md": {
-    "bytes": 3171,
-    "sha256": "0a35a57614ac2501331203d7a6557f63b8877612d2145b31c5ebfb86a82243b6"
+    "bytes": 4087,
+    "sha256": "fd0ae0cb9dd5b8ac413cbbdb19d1bfbc7d2c06d339abab6bc9ee5af4e7061966"
   },
   "LICENSE": {
     "bytes": 11358,
@@ -11,6 +11,10 @@
     "bytes": 3777,
     "sha256": "aa16ad27f8681c17ef59f67ee14161a00b4ec01c4d16e1e1475ce535cea733fe"
   },
+  "SEMANTIC_AUDIT.md": {
+    "bytes": 10403,
+    "sha256": "5a2c9c720eae49ce17d396d2d3d3cde778ae2ca24059298fe895e5c3cbf85248"
+  },
   "atlas.py": {
     "bytes": 7068,
     "sha256": "4433bd61f24fdf2fc03ab1ef06c53fe4d612e56965560d0ea1d232b9bb7d6cde"
@@ -19,9 +23,21 @@
     "bytes": 1008,
     "sha256": "421124f3bcf864faa7f7beb96fcdf9065ae68808092728dc0de32530bd307bed"
   },
+  "challenge_index.py": {
+    "bytes": 9541,
+    "sha256": "e35ea54e564a8008722b138b088ff32e3b112859f866f877fa3cb3e40db5d03f"
+  },
+  "explore.py": {
+    "bytes": 2330,
+    "sha256": "19742354c86a05a47556eb276c40a4667ef4529a493d6823ed5faf154f083efa"
+  },
   "tests/test_atlas.py": {
     "bytes": 2408,
     "sha256": "4cf556a8c8a228fac33ea449088300d573c2177db3e4a1f961381fdc44082fc8"
+  },
+  "tests/test_challenge_index.py": {
+    "bytes": 3056,
+    "sha256": "396c7ec027f3dd93f6c72ca0480847d10ae4e02d484278787870abc382615f8c"
   },
   "generated/ATLAS.md": {
     "bytes": 9575,
@@ -31,12 +47,20 @@
     "bytes": 62787,
     "sha256": "53ed84ad07fd21a4ac268de1987558f9538bd5cfb1d186dffdb5268aba52c043"
   },
+  "generated/DEFINITION_CROSSWALK.md": {
+    "bytes": 61324,
+    "sha256": "b466d0a8922922cfcb95cb3de2eef9d4cb44cfac68bc26d98a3c5726637039e9"
+  },
+  "generated/challenge-index.json.gz": {
+    "bytes": 183121,
+    "sha256": "93f052bc797767bfcfb0417ab05e28e44b0951dd52585a662b48a8c854d577a8"
+  },
   "audit.log": {
-    "bytes": 832,
-    "sha256": "39a077372d60388db4ffb4415250f3e24ca1ac77d9515b7277c9c1bbb69a8baa"
+    "bytes": 1623,
+    "sha256": "7516c81a6c430cbb30a85112b2cb37198a8ba7b4925a90cf699270a6dba2ffda"
   },
   ".gitignore": {
-    "bytes": 33,
-    "sha256": "92675bc5e650428ef3039d28edada6e1451dc3c76c2ad25337307f376d1ad41e"
+    "bytes": 64,
+    "sha256": "da0051cda19e039d3674d19cd1c34d065d0d30fcb0a8d876aa006661682cc556"
   }
 }
