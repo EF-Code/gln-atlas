@@ -1,0 +1,13 @@
+test_changed_statement_rejected (test_atlas.SourceChecks.test_changed_statement_rejected) ... ok
+test_duplicate_target_rejected (test_atlas.SourceChecks.test_duplicate_target_rejected) ... ok
+test_exact_manifest (test_atlas.SourceChecks.test_exact_manifest) ... ok
+test_expected_locations_and_rh (test_atlas.SourceChecks.test_expected_locations_and_rh) ... ok
+test_missing_placeholder_rejected (test_atlas.SourceChecks.test_missing_placeholder_rejected) ... ok
+test_reproducible_snapshot (test_atlas.SourceChecks.test_reproducible_snapshot) ... ok
+test_solution_placeholder_rejected (test_atlas.SourceChecks.test_solution_placeholder_rejected) ... ok
+test_wrong_blob_rejected (test_atlas.SourceChecks.test_wrong_blob_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.445s
+
+OK

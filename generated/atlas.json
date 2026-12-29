@@ -1,0 +1,1432 @@
+{
+  "repository": "https://github.com/constantterm/gln",
+  "commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "source_blob_sha1": {
+    "Challenge.lean": "5fce885445240d6c0f0cdb621c71ea8cbc56a400",
+    "Results/Main.lean": "2656a8af4d243dc204415bd633aab71118518c4c",
+    "Results/Definitions.lean": "538fedee4bd42961ccac35ed9d5303ee883b03bc",
+    "Results/Beyond.lean": "037987e9b317d168ae7cc07abd02d4ddd1f058bc",
+    "Results/All.lean": "045bd272daf70bcd20cc291c62c420de16fd23b3",
+    "comparator.json": "e47fed318d4e0ae1b313a81cbad087de5677dd7e",
+    "lean-toolchain": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5"
+  },
+  "headline_count": 29,
+  "manifest_entries": 3858,
+  "other_manifest_entries": 3829,
+  "source_signature_matches": 29,
+  "theorems": [
+    {
+      "name": "Results.words",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37621,
+          37625
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37621-L37625"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          111,
+          120
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L111-L120"
+      },
+      "signature_sha256": "5895ce96b6a511eea80405cc2cf897526029bb19e97811c8abaaa7bccf90e3dd",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "ArtinSatoTate.FrobeniusExistsAtEveryPlace",
+        "CompletedLFunctionResults.CompletedLDataExist",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "LocalCorrespondence.LLC",
+        "MainClauses.ArithmeticGeometry.AutomorphicFormDictionary",
+        "MainClauses.ArithmeticGeometry.Existence",
+        "MainClauses.ArithmeticGeometry.Field.Choices",
+        "MainClauses.ArithmeticGeometry.FlathDecomposition.Result",
+        "MainClauses.ArithmeticGeometry.LocalConstantsAreDeligne",
+        "MainClauses.ArithmeticGeometry.Model.AutomorphicFormDictionary",
+        "MainClauses.ArithmeticGeometry.Model.Extensions",
+        "MainClauses.ArithmeticGeometry.Model.MultiplicityOne",
+        "MainClauses.ArithmeticGeometry.Place.Words",
+        "MainClauses.ArithmeticGeometry.Ring.Applications",
+        "MainClauses.ArithmeticGeometry.Ring.EveryField",
+        "MainClauses.ArithmeticGeometry.Ring.FontaineDefinitionsAgree",
+        "MainClauses.ArithmeticGeometry.Ring.PeriodRingsComparison",
+        "MainClauses.ArithmeticGeometry.Ring.Weights",
+        "MainClauses.ArithmeticGeometry.Words",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.DeRhamDefinitionsAgree",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.RingsAgree",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.WeilDeligneDefinitionsAgree"
+      ],
+      "body_qualified_name_candidates": [
+        "ArtinSatoTate.sanFrob",
+        "MainClauses.ArithmeticGeometry.Field.result",
+        "MainClauses.ArithmeticGeometry.FlathDecomposition.result",
+        "MainClauses.ArithmeticGeometry.Place.result",
+        "MainClauses.ArithmeticGeometry.Ring.applications",
+        "MainClauses.ArithmeticGeometry.Ring.fieldsAgree",
+        "MainClauses.ArithmeticGeometry.Ring.periodRingsComparison_holds",
+        "MainClauses.ArithmeticGeometry.Ring.weights",
+        "MainClauses.ArithmeticGeometry.Ring.wordsAgree",
+        "MainClauses.ArithmeticGeometry.cusp_form_definitions_comparison_holds",
+        "MainClauses.ArithmeticGeometry.existence",
+        "MainClauses.ArithmeticGeometry.models",
+        "ReciprocityAllWeights.MainTheorems₅.rings"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.cusp_forms_are_covers",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37627,
+          37628
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37627-L37628"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          122,
+          125
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L122-L125"
+      },
+      "signature_sha256": "6c75bcd91877fa66c39b4730714f7074a3fb6fcb03d803552adfc1d5ab9a91a0",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "FormsAsCovers.Statement.IsCover",
+        "FormsOfAllRanks.Statement.Eigenform",
+        "MainClauses.ArithmeticGeometry.AllSums.Covers",
+        "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.Result"
+      ],
+      "body_qualified_name_candidates": [
+        "Collection.Top.transfers",
+        "GeneralLinearForms.MainTheorems₃.partial_all_number_fields_of_transfers",
+        "MainClauses.ArithmeticGeometry.AllSums.covers",
+        "MainClauses.ArithmeticGeometry.CoverRepresentations.CoverEveryPlace.result",
+        "h.covers"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.ramanujan_selberg",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37630,
+          37632
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37630-L37632"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          127,
+          130
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L127-L130"
+      },
+      "signature_sha256": "090c3562caa61fd69efd0d06552d39cb73654e65a0d32f2c4790da34cbc11c0a",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "CharactersWithLocalConditions.Fld",
+        "GeneralLinearForms.Main.Laplace",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.Congruence.SelbergBoundClassicalForms",
+        "MainClauses.ArithmeticGeometry.Eigen.OverField",
+        "MainClauses.ArithmeticGeometry.Infinity.Result",
+        "MainClauses.ArithmeticGeometry.Model.Ramanujan",
+        "SectionsAndComplements.Close.SpecialLinearHaarMeasure.Result"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.Congruence.result",
+        "MainClauses.ArithmeticGeometry.Eigen.result",
+        "MainClauses.ArithmeticGeometry.Infinity.result",
+        "MainClauses.ArithmeticGeometry.models",
+        "SectionsAndComplements.Close.SpecialLinearHaarMeasure.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.riemann_hypothesis_standard_and_pairs",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37634,
+          37637
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37634-L37637"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          132,
+          137
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L132-L137"
+      },
+      "signature_sha256": "041f72c7e1de52a72a4e6159f780e01feabf6308f9be1b8e3707fa2a35fa0cb8",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": true,
+      "signature_qualified_name_candidates": [
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.GrandRiemannCuspidal",
+        "MainClauses.ArithmeticGeometry.GrandRiemannIsobaric",
+        "MainClauses.ArithmeticGeometry.GrandRiemannPairs",
+        "MainClauses.ArithmeticGeometry.Growth.AllPairs",
+        "MainClauses.ArithmeticGeometry.Growth.AllSums",
+        "MainClauses.ArithmeticGeometry.Growth.Exponents",
+        "MainClauses.ArithmeticGeometry.Model.GrandRiemann",
+        "MainClauses.ArithmeticGeometry.RankinSelbergFactors",
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.Orders",
+        "SectionsAndComplements.Close.Gu.Products",
+        "SectionsAndComplements.Close.NonUnitaryPairs.AutomorphicFormDictionary",
+        "SectionsAndComplements.Close.NonUnitaryPairs.Exist",
+        "SectionsAndComplements.Close.NonUnitaryPairs.GrandRiemann",
+        "_root_.RiemannHypothesis"
+      ],
+      "body_qualified_name_candidates": [
+        "GaussianFoundations.Main.riemann",
+        "MainClauses.ArithmeticGeometry.grand_riemann_hypothesis_holds",
+        "MainClauses.ArithmeticGeometry.models",
+        "MainClauses.ArithmeticGeometry.pairs",
+        "SectionsAndComplements.Close.Gu.result",
+        "SectionsAndComplements.Close.NonUnitaryPairs.top"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.base_change_induction_strong_artin",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37639,
+          37641
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37639-L37641"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          139,
+          144
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L139-L144"
+      },
+      "signature_sha256": "d9e9e30b143f74775a7d98daa3aa1871ead6d5d4975c07cc869de5f51eb17264",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.Descents",
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Clifford",
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.CyclicDescent",
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.Extension",
+        "MainClauses.ArithmeticGeometry.Model.StrongArtin",
+        "MainClauses.ArithmeticGeometry.Model.Transfers",
+        "MainClauses.ArithmeticGeometry.Transfers",
+        "MainClauses.ArithmeticGeometry.Twist.Descent",
+        "SectionsAndComplements.Close.Gu.Descents"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result",
+        "MainClauses.ArithmeticGeometry.descents",
+        "MainClauses.ArithmeticGeometry.models",
+        "MainClauses.ArithmeticGeometry.transfers_holds",
+        "MainClauses.ArithmeticGeometry.twistedDescent",
+        "SectionsAndComplements.Close.Gu.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.purity_and_riemann_hypothesis",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37643,
+          37645
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37643-L37645"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          146,
+          150
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L146-L150"
+      },
+      "signature_sha256": "df3d988b6548e2776d2fb2ad4a68f0e6b727fa450c59a2cb6dc636da5a397b7d",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "CharactersWithLocalConditions.Fld",
+        "FontaineMazurTheory.HasseWeilWithTrueFactors",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.Dict.AdicRepresentations",
+        "MainClauses.ArithmeticGeometry.Field.PureRepresentations",
+        "MainClauses.ArithmeticGeometry.FunctionalEquation",
+        "MainClauses.ArithmeticGeometry.Purity.Result",
+        "MainClauses.IntegralRep.Main"
+      ],
+      "body_qualified_name_candidates": [
+        "FontaineMazurTheory.hasseWeilTrue",
+        "MainClauses.ArithmeticGeometry.Field.result",
+        "MainClauses.ArithmeticGeometry.Purity.result",
+        "MainClauses.ArithmeticGeometry.functionalEquation",
+        "MainClauses.ArithmeticGeometry.galois_rep_definitions_comparison_holds",
+        "MainClauses.IntegralRep.main"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.eigenvalue_one_quarter_implies_artin",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37647,
+          37648
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37647-L37648"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          152,
+          155
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L152-L155"
+      },
+      "signature_sha256": "71e6e8692b813d390bad29cad9cc5e071833d188fec5afbfdbd00b1e8dbf6edd",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "FiniteCoverTheory.Statement.ArtinAtEveryPrime",
+        "MainClauses.ArithmeticGeometry.Congruence.Conductor",
+        "MainClauses.ArithmeticGeometry.Congruence.EigenvalueOneQuarterClassicalForms",
+        "MainClauses.ArithmeticGeometry.MaassFormsAdelic.Result",
+        "MainClauses.ArithmeticGeometry.Newform.LocalGlobal",
+        "Quarter.EigenvaluesAreAlgebraic",
+        "SectionsAndComplements.Close.Two.Existence",
+        "SectionsAndComplements.Close.Two.RankTwoAndConverse"
+      ],
+      "body_qualified_name_candidates": [
+        "FiniteCoverTheory.Main.artin_at_every_prime",
+        "MainClauses.ArithmeticGeometry.Congruence.result",
+        "MainClauses.ArithmeticGeometry.MaassFormsAdelic.more",
+        "MainClauses.ArithmeticGeometry.MaassFormsAdelic.result",
+        "MainClauses.ArithmeticGeometry.newforms",
+        "SectionsAndComplements.Close.Two.cusp_forms_are_eigenforms",
+        "SectionsAndComplements.Close.Two.existence"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.cusp_forms_equiv_irreducible_representations",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37650,
+          37656
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37650-L37656"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          157,
+          168
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L157-L168"
+      },
+      "signature_sha256": "b2a31b80403646ed41044efb69a4c73bd21306fb83b4bebe572c50aefbe34cc4",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "GaussianFoundations.Integers.Large",
+        "GaussianFoundations.Integers.Theta",
+        "GaussianFoundations.Lin",
+        "GaussianFoundations.World",
+        "GeneralLinearForms.LanglandsGroupStatements.IsWeaklyAutomorphic",
+        "GeneralLinearForms.MainStatements₂",
+        "GeneralLinearForms.MainStatements₂.Artin",
+        "GeneralLinearForms.MainStatements₂.Every",
+        "GeneralLinearForms.MainStatements₂.Extension",
+        "GeneralLinearForms.MainStatements₂.Foundations",
+        "GeneralLinearForms.MainStatements₂.Group.OnGood",
+        "GeneralLinearForms.MainStatements₂.Lifts",
+        "GeneralLinearForms.MainStatements₂.Weil2.Free",
+        "GeneralLinearForms.MainStatements₂.Weil2.OnGood",
+        "GeneralLinearForms.SatakeSystemBackground.Sys",
+        "LanglandsGroupTheory.Equipped",
+        "LanglandsGroupTheory.Represents",
+        "MainClauses.ArithmeticGeometry.AllSums.BorelJacquetCompatibility",
+        "MainClauses.ArithmeticGeometry.AllSums.Groups",
+        "MainClauses.ArithmeticGeometry.LanglandsGroupDefinitionsAgree",
+        "MainClauses.ArithmeticGeometry.WeilDeligneParameters",
+        "ModelCorollaries.Statement.Claims",
+        "ModelCorollaries.Statement.NotEmpty",
+        "SectionsAndComplements.Close.Gr.Uniqueness",
+        "Shape.Splitting",
+        "r.Gives"
+      ],
+      "body_qualified_name_candidates": [
+        "Collection.Top.transfers",
+        "GeneralLinearForms.MainStatements₂.theorem_and_complements_of_transfers",
+        "GeneralLinearForms.MainTheorems₃.all_number_fields_of_transfers",
+        "MainClauses.ArithmeticGeometry.AllSums.borelJacquetCompatibility_holds",
+        "MainClauses.ArithmeticGeometry.AllSums.groups",
+        "MainClauses.ArithmeticGeometry.langlandsGroupDefinitionsAgree_holds",
+        "MainClauses.ArithmeticGeometry.weilDeligneParameters",
+        "ModelCorollaries.Statement.notEmpty",
+        "SectionsAndComplements.Close.Gr.uniqueness",
+        "c.claims",
+        "h.covers",
+        "m.fields",
+        "m.free.unique.isogenous",
+        "m.free.unique.same",
+        "m.free.weil",
+        "r.fields"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.functoriality_all_representations",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37658,
+          37659
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37658-L37659"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          170,
+          172
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L170-L172"
+      },
+      "signature_sha256": "46e67b63bad8c7fd28245d78daf988174f444b6a6640757c51094d0930e127eb",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.LGroupGaloisRepresentationsTheorem",
+        "MainClauses.ArithmeticGeometry.LGroupGaloisRepresentations.OtherForms",
+        "MainClauses.ArithmeticGeometry.Rest.WeilDeligneOperations₂.SubquotientsInductionsAboveEll",
+        "SectionsAndComplements.Close.BlockLifts.Result",
+        "SectionsAndComplements.Close.FunctorialLifts.Result",
+        "SectionsAndComplements.Close.Gq.More",
+        "SectionsAndComplements.Close.Gq.OtherForms",
+        "SectionsAndComplements.Close.Gq.Result",
+        "SectionsAndComplements.Close.Gr.Result",
+        "SectionsAndComplements.Close.Gr.ResultAdic",
+        "SectionsAndComplements.Close.LawsOfLifts.Result",
+        "SectionsAndComplements.Close.WeilForm.Result"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.descents",
+        "MainClauses.ArithmeticGeometry.lGroups",
+        "SectionsAndComplements.Close.BlockLifts.result",
+        "SectionsAndComplements.Close.FunctorialLifts.result",
+        "SectionsAndComplements.Close.Gq.result",
+        "SectionsAndComplements.Close.Gr.result",
+        "SectionsAndComplements.Close.Gr.resultAdic",
+        "SectionsAndComplements.Close.LawsOfLifts.result",
+        "SectionsAndComplements.Close.WeilForm.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.galois_to_automorphic",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37661,
+          37662
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37661-L37662"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          174,
+          176
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L174-L176"
+      },
+      "signature_sha256": "ca75c5aa2fea79f69939665fe38d097a9d7a9f3d493e8847fee08c9a500827ed",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.Field.GeometricRepresentations",
+        "MainClauses.ArithmeticGeometry.Field.PureRepresentations",
+        "MainClauses.ArithmeticGeometry.Field.TateTwistSubquotients",
+        "MainClauses.ArithmeticGeometry.Place.Compatibility",
+        "SectionsAndComplements.Close.Gs.Automorphy"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.Field.result",
+        "MainClauses.ArithmeticGeometry.Place.result",
+        "SectionsAndComplements.Close.Gs.automorphy"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37664,
+          37670
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37664-L37670"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          178,
+          188
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L178-L188"
+      },
+      "signature_sha256": "cb75906c199016701fcf83917929d5188770eb063a139790ccc57d1594358728",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "CharactersWithLocalConditions.Fld",
+        "D.IsLanglands",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "LocalLanglandsTheory.Datum",
+        "MainClauses.ArithmeticGeometry.Field.SatoTate",
+        "MainClauses.ArithmeticGeometry.GrandRiemannLifts",
+        "MainClauses.ArithmeticGeometry.Joint.Cohomology",
+        "MainClauses.ArithmeticGeometry.Joint.Groups",
+        "MainClauses.ArithmeticGeometry.Joint.Twists",
+        "MainClauses.ArithmeticGeometry.Lift.GrandRiemann",
+        "MainClauses.ArithmeticGeometry.Name.Cases",
+        "MainClauses.ArithmeticGeometry.Name.Conjugate",
+        "MainClauses.ArithmeticGeometry.Name.OverField",
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.ComplexLifts",
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.Lifts",
+        "SectionsAndComplements.Close.Gb.GrandRiemann",
+        "SectionsAndComplements.Close.Gb.SatoTate",
+        "SectionsAndComplements.Close.Gr.Result",
+        "SectionsAndComplements.Close.Gr.TwoGroups",
+        "SectionsAndComplements.Close.WeilForm.GrandRiemann"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.Field.result",
+        "MainClauses.ArithmeticGeometry.Joint.result",
+        "MainClauses.ArithmeticGeometry.Name.result",
+        "MainClauses.ArithmeticGeometry.Name.whole",
+        "MainClauses.ArithmeticGeometry.Rest.ZerosAndPoles.result",
+        "MainClauses.ArithmeticGeometry.grand_riemann_hypothesis_holds",
+        "MainClauses.ArithmeticGeometry.grand_riemann_langlands_lFunctions_holds",
+        "SectionsAndComplements.Close.Gb.grandRiemann",
+        "SectionsAndComplements.Close.Gb.satoTate",
+        "SectionsAndComplements.Close.Gr.result",
+        "SectionsAndComplements.Close.Gr.twoGroups",
+        "SectionsAndComplements.Close.WeilForm.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.automorphic_to_galois",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37672,
+          37675
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37672-L37675"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          190,
+          196
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L190-L196"
+      },
+      "signature_sha256": "9995d68b948ade598d50bd95ed2ac5f439e99dcdadf532bdad00981ff5996f5a",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "LocalLanglandsTheory.ConjugatesUnderAutComplex.Result",
+        "MainClauses.ArithmeticGeometry.IsobaricIndependence",
+        "MainClauses.ArithmeticGeometry.IsobaricReciprocity",
+        "MainClauses.ArithmeticGeometry.Model.AdicReciprocity",
+        "MainClauses.ArithmeticGeometry.Place.Result",
+        "ReciprocityAllWeights.GaloisConjugates.AlgebraicFormsAreArithmetic",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.CrystallineAbove",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.ForMatchingPairs",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.SemistableAbove",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.SemistableAway",
+        "ReciprocityAllWeights.LocalGlobalCompatibility.UnramifiedAway",
+        "SectionsAndComplements.Close.Gs.Result",
+        "SectionsAndComplements.Close.RationalityOfParameters.Result",
+        "SectionsAndComplements.Close.RationalityOfParameters.UniqueModelsAndConverse",
+        "ℓ.Prime"
+      ],
+      "body_qualified_name_candidates": [
+        "Collection.Top.conjugates",
+        "Collection.Top.reciprocity",
+        "Collection.Top.semistablePlaces",
+        "MainClauses.ArithmeticGeometry.Place.result",
+        "MainClauses.ArithmeticGeometry.isobaricIndependence",
+        "MainClauses.ArithmeticGeometry.isobaricReciprocity",
+        "MainClauses.ArithmeticGeometry.modelsAdic",
+        "SectionsAndComplements.Close.Gs.result",
+        "SectionsAndComplements.Close.RationalityOfParameters.more",
+        "SectionsAndComplements.Close.RationalityOfParameters.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.arithmetic_representations_de_rham",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37677,
+          37679
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37677-L37679"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          198,
+          201
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L198-L201"
+      },
+      "signature_sha256": "8e39632d43bd9c29d76f161a610710f13d90b6905323dc7bc28a36883110f85a",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "CharactersWithLocalConditions.Fld",
+        "GlobalDeRham.ArithmeticRepresentationsAreDeRham",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.FontaineMazur",
+        "MainClauses.ArithmeticGeometry.Dict.AdicRepresentations",
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.FontaineMazur"
+      ],
+      "body_qualified_name_candidates": [
+        "GlobalDeRham.arithmeticRepresentationsAreDeRham",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result",
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.result"
+      ],
+      "headline_reference_candidates": [
+        "Results.purity_and_riemann_hypothesis"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.weight_monodromy_theorem",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37681,
+          37682
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37681-L37682"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          203,
+          206
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L203-L206"
+      },
+      "signature_sha256": "f2063f64dab02ba246461c404b551cb7859bcec063a31d1579cc069f07c11156",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.AtEveryPlace",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.WeightMonodromy",
+        "MainClauses.ArithmeticGeometry.Proper.WeightMonodromy",
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Arithmetic",
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.Geometric"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result",
+        "MainClauses.ArithmeticGeometry.Proper.weightMonodromy",
+        "MainClauses.ArithmeticGeometry.WeightMonodromyEveryPrime.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.artin_type_implies_artin",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37684,
+          37684
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37684-L37684"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          208,
+          209
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L208-L209"
+      },
+      "signature_sha256": "b8f279fb0db751aa9d0008e9621f0247a26a23a66632692d4a61cbbfdbba8822",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "FontaineMazurTheory.WeightZeroImpliesFiniteImage",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.Artin.Correspondence",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.ArtinType",
+        "MainClauses.ArithmeticGeometry.Formal.ArtinAdicComplexComparison",
+        "SectionsAndComplements.Close.SenTheory.ContinuousRepresentationEquivalences",
+        "SectionsAndComplements.Close.SenTheory.EveryField"
+      ],
+      "body_qualified_name_candidates": [
+        "FontaineMazurTheory.weightZeroImpliesFiniteImage",
+        "MainClauses.ArithmeticGeometry.DescentOverNumberFields.result",
+        "MainClauses.ArithmeticGeometry.Formal.result",
+        "MainClauses.ArithmeticGeometry.artin_correspondence_holds",
+        "SectionsAndComplements.Close.SenTheory.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.weights_zero_one_iff_abelian_varieties",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37686,
+          37690
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37686-L37690"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          211,
+          221
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L211-L221"
+      },
+      "signature_sha256": "a4218b993d79f4b75e0ae4168fc06d8a10647e0c42429104881b3a47d12da379",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "AbelianMotives.ClassicalResults₂.WeightOneSystems.EveryPlace",
+        "AbelianMotives.ClassicalResults₂.WeightOneSystems.FontaineMazurWeightsZeroOne",
+        "CharactersWithLocalConditions.Fld",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.AbelianCuspForms.CitedAbelianVarietyFacts",
+        "MainClauses.AbelianCuspForms.WeightsZeroOneIffAbelianVarieties",
+        "MainClauses.ArithmeticGeometry.AbelGeometry.Clauses",
+        "MainClauses.ArithmeticGeometry.AbelianModularity.Forms",
+        "MainClauses.ArithmeticGeometry.Field.Converse",
+        "MainClauses.ArithmeticGeometry.Field.Example",
+        "MainClauses.ArithmeticGeometry.Field.Pairs"
+      ],
+      "body_qualified_name_candidates": [
+        "AbelianMotives.ClassicalResults₂.MainTheorems₄.abelian_main_theorem_ell_two",
+        "AbelianMotives.ClassicalResults₂.PeriodTheorem.faltings",
+        "AbelianMotives.ClassicalResults₂.WeightOneSystems.result",
+        "MainClauses.AbelianCuspForms.WeightsZeroOneIffAbelianVarieties",
+        "MainClauses.AbelianCuspForms.twoAdic_hypothesis_of_shtuka_formulation",
+        "MainClauses.ArithmeticGeometry.AbelGeometry.result",
+        "MainClauses.ArithmeticGeometry.AbelianModularity.result.2.1.forms",
+        "MainClauses.ArithmeticGeometry.Field.abelianVarieties"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.hasse_weil_smooth_proper",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37692,
+          37697
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37692-L37697"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          223,
+          232
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L223-L232"
+      },
+      "signature_sha256": "0918c5095182210cc1a3c8e762b9ae5e75987d52d67081cfdba256030f72cf28",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "AlgebraicGeometry.Scheme",
+        "AlgebraicGeometry.Spec",
+        "CategoryTheory.Limits.pullback.snd",
+        "CharactersWithLocalConditions.Fld",
+        "CharactersWithLocalConditions.Qb",
+        "LocalCorrespondence.IsLocalLanglandsData",
+        "MainClauses.ArithmeticGeometry.Chow.MotiveResult",
+        "MainClauses.ArithmeticGeometry.Chow.TensorResult",
+        "MainClauses.ArithmeticGeometry.Complete.Result",
+        "MainClauses.ArithmeticGeometry.Field.HasseWeilSerre",
+        "MainClauses.ArithmeticGeometry.FiniteType.Whole",
+        "MainClauses.ArithmeticGeometry.Projector.Result",
+        "MainClauses.ArithmeticGeometry.Proper.GoodReduction",
+        "MainClauses.ArithmeticGeometry.ProperChow.Result",
+        "ReciprocityAllWeights.EtaleCohomologyOfVarieties.IsVariety",
+        "UnitarySimilitudeShimura.spectrumMap₂"
+      ],
+      "body_qualified_name_candidates": [
+        "CategoryTheory.IsPullback.of_hasPullback",
+        "MainClauses.ArithmeticGeometry.Chow.motiveResult",
+        "MainClauses.ArithmeticGeometry.Chow.tensorResult",
+        "MainClauses.ArithmeticGeometry.Complete.result",
+        "MainClauses.ArithmeticGeometry.Field.result",
+        "MainClauses.ArithmeticGeometry.FiniteType.whole",
+        "MainClauses.ArithmeticGeometry.Projector.result",
+        "MainClauses.ArithmeticGeometry.Proper.lFunctions",
+        "MainClauses.ArithmeticGeometry.ProperChow.result",
+        "hf.baseChange"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.section_conjecture_theorem",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37699,
+          37723
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37699-L37723"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          234,
+          278
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L234-L278"
+      },
+      "signature_sha256": "189a3e9e4c025aa3e399dcd1bfa668eba4bc7e18b9b27ab0756d03c04d7c1776",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "AlgebraicGeometry.GeometricallyConnected",
+        "AlgebraicGeometry.IsProper",
+        "AlgebraicGeometry.SmoothOfRelativeDimension",
+        "AlgebraicGeometry.Spec",
+        "CategoryTheory.Over",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.BothCasesOccur",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.EntirenessCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.Extension",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.HodgeTateComplements",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectArtinValues",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectEntirenessCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LObjectTheorem",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LawComplements",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LawWithoutRamification",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.LocalLaw",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.OnePlaceCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.ReciprocityLaw",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.SmoothOrNodal",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.CurvesAreParameters",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.IharaIsomorphism",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.LGroupTheorem",
+        "MainClauses.AnabelianReciprocity.Forms.MultiplicityOne",
+        "MainClauses.AnabelianReciprocity.Forms.SpectralDecomposition",
+        "MainClauses.AnabelianReciprocity.ProP.AsymmetricEigenformsAreCurves",
+        "MainClauses.AnabelianReciprocity.ProP.BothCasesOccurWithCusps",
+        "MainClauses.AnabelianReciprocity.ProP.ClosedProPReciprocityAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.CurveIsUnique",
+        "MainClauses.AnabelianReciprocity.ProP.CurveIsUniqueUpToUniqueIso",
+        "MainClauses.AnabelianReciprocity.ProP.CurvesAreGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.EigenformsAreCurves",
+        "MainClauses.AnabelianReciprocity.ProP.IsGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.IsProSurfaceGroup",
+        "MainClauses.AnabelianReciprocity.ProP.IsUnramifiedAt",
+        "MainClauses.AnabelianReciprocity.ProP.ProPLawAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.ProPLawWithCuspsAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.ProPReciprocityAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.PuncturedCurveIsUnique",
+        "MainClauses.AnabelianReciprocity.ProP.PuncturedCurvesAreGeometric",
+        "MainClauses.AnabelianReciprocity.Tower.AsymmetricCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.AsymmetricTowerTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.AutomorphyTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.CurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.DeRhamCriterion",
+        "MainClauses.AnabelianReciprocity.Tower.DeterminationTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.EigenformTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.ExactCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.ExactMatchingTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.ExactTowerTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.ExampleTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.FullCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.LiftingTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.LimitTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.MetabelianTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.MultiplierTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.NormalisationExampleTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.NormalisationTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.OuterActionTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.TowerExistenceTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.TowerTheorem",
+        "SectionsAndComplements.BirationalConjecture",
+        "SectionsAndComplements.OpenConjecture",
+        "SectionsAndComplements.SectionConjecture",
+        "SectionsAndComplements.genus",
+        "X.hom",
+        "X.Δ",
+        "p.Prime"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.bothCasesOccur",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.entirenessCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.hodgeTateComplements",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lObjectArtinValues",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lObjectEntirenessCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lObjectTheorem_holds",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lawComplements",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.lawWithoutRamification",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.localLaw",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.onePlaceCriterion",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.reciprocityLaw",
+        "MainClauses.AnabelianReciprocity.AnabelianReciprocityLaw.smoothOrNodal",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.curvesAreParameters",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.iharaIsomorphism",
+        "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.lGroupTheorem_holds",
+        "MainClauses.AnabelianReciprocity.Forms.Rigidity.riemannExistence",
+        "MainClauses.AnabelianReciprocity.Forms.multiplicityOne",
+        "MainClauses.AnabelianReciprocity.Forms.spectralDecomposition",
+        "MainClauses.AnabelianReciprocity.ProP.asymmetricEigenformsAreCurves",
+        "MainClauses.AnabelianReciprocity.ProP.bothCasesOccurWithCusps",
+        "MainClauses.AnabelianReciprocity.ProP.closedProPReciprocityAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.curveIsUnique",
+        "MainClauses.AnabelianReciprocity.ProP.curveIsUniqueUpToUniqueIso",
+        "MainClauses.AnabelianReciprocity.ProP.curvesAreGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.eigenformsAreCurves",
+        "MainClauses.AnabelianReciprocity.ProP.exists_isGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.exists_not_isGeometric",
+        "MainClauses.AnabelianReciprocity.ProP.proPLawAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.proPLawWithCuspsAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.proPReciprocityAtEveryPrime",
+        "MainClauses.AnabelianReciprocity.ProP.puncturedCurveIsUnique",
+        "MainClauses.AnabelianReciprocity.ProP.puncturedCurvesAreGeometric",
+        "MainClauses.AnabelianReciprocity.Tower.asymmetricCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.asymmetricTowerTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.automorphyTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.curveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.deRhamCriterion",
+        "MainClauses.AnabelianReciprocity.Tower.determinationTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.eigenformTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.exactCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.exactMatchingTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.exactTowerTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.exampleTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.fullCurveTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.liftingTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.limitTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.metabelianTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.multiplierTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.normalisationExampleTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.normalisationTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.outerActionTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.towerExistenceTheorem",
+        "MainClauses.AnabelianReciprocity.Tower.towerTheorem",
+        "SectionsAndComplements.birationalConjecture",
+        "SectionsAndComplements.openConjecture",
+        "SectionsAndComplements.sectionConjecture",
+        "SectionsAndComplements.witness_exists_smooth_proper_curve_two_le_genus"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.p_curvature_theorem",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37725,
+          37728
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37725-L37728"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          280,
+          286
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L280-L286"
+      },
+      "signature_sha256": "a1b28edbdf7b2e1332d3a05ad69aae59bf4f47673a7ef7d4c174c53bd46d4545",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "GrothendieckKatz.FunctionField",
+        "GrothendieckKatz.GrothendieckConjecture",
+        "GrothendieckKatz.GrothendieckOnLine",
+        "GrothendieckKatz.InCoordinates",
+        "GrothendieckKatz.IndependenceOnVarieties",
+        "GrothendieckKatz.IndependenceOverFunctionFields",
+        "GrothendieckKatz.KatzConjecture",
+        "GrothendieckKatz.LieAlgebraIsSubspace",
+        "PCurvatureTheory.FieldForm",
+        "PCurvatureTheory.Grothendieck",
+        "PCurvatureTheory.ReductionForm",
+        "PCurvatureTheory.ScalarForm"
+      ],
+      "body_qualified_name_candidates": [
+        "GrothendieckKatz.functionField",
+        "GrothendieckKatz.grothendieck",
+        "GrothendieckKatz.inCoordinates",
+        "GrothendieckKatz.independenceOnVarieties",
+        "GrothendieckKatz.independenceOverFunctionFields",
+        "GrothendieckKatz.katz",
+        "GrothendieckKatz.lieAlgebraIsSubspace",
+        "GrothendieckKatz.onLine",
+        "PCurvatureTheory.fieldForm",
+        "PCurvatureTheory.grothendieck",
+        "PCurvatureTheory.reductionForm",
+        "PCurvatureTheory.scalarForm"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.ramanujan",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37730,
+          37730
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37730-L37730"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          288,
+          288
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L288-L288"
+      },
+      "signature_sha256": "fff328a7af9dfe7c9000cb35c00bbf3b8a6b98f8880d8b6f9b6250010d80b5df",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [],
+      "body_qualified_name_candidates": [],
+      "headline_reference_candidates": [
+        "Results.ramanujan_selberg"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.riemannForMotives",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37732,
+          37732
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37732-L37732"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          289,
+          289
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L289-L289"
+      },
+      "signature_sha256": "d109d0fad2ee4622db7c72119e3b3286cc6c2f368649f02c6a59772ac1f54c3c",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [],
+      "body_qualified_name_candidates": [],
+      "headline_reference_candidates": [
+        "Results.purity_and_riemann_hypothesis",
+        "Results.galois_to_automorphic",
+        "Results.hasse_weil_smooth_proper"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.automorphyOfMotives",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37734,
+          37734
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37734-L37734"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          290,
+          290
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L290-L290"
+      },
+      "signature_sha256": "28981f99523c6e936f84d2da124ad664b53b8fe7c241c566dceb568f6deaa5fb",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [],
+      "body_qualified_name_candidates": [],
+      "headline_reference_candidates": [
+        "Results.galois_to_automorphic",
+        "Results.hasse_weil_smooth_proper"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.grandRiemann",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37736,
+          37736
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37736-L37736"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          291,
+          291
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L291-L291"
+      },
+      "signature_sha256": "7f3bb523f1b55038f34ce647b1859c95765d782f5b93059645b0a0a7c2a5dd9e",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [],
+      "body_qualified_name_candidates": [],
+      "headline_reference_candidates": [
+        "Results.riemann_hypothesis_standard_and_pairs",
+        "Results.riemann_hypothesis_automorphic_and_sato_tate"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.eigenvalueOneQuarter",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37738,
+          37738
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37738-L37738"
+      },
+      "solution": {
+        "path": "Results/Main.lean",
+        "lines": [
+          292,
+          292
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Main.lean#L292-L292"
+      },
+      "signature_sha256": "a983230e0d68e777d51cf87ab1634381f1a4f9a2088b23d44bed5a1d887c901c",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [],
+      "body_qualified_name_candidates": [],
+      "headline_reference_candidates": [
+        "Results.eigenvalue_one_quarter_implies_artin",
+        "Results.artin_type_implies_artin"
+      ],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.points_are_zeros_definition",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37753,
+          37753
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37753-L37753"
+      },
+      "solution": {
+        "path": "Results/Definitions.lean",
+        "lines": [
+          59,
+          60
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Definitions.lean#L59-L60"
+      },
+      "signature_sha256": "f35a1c13321377d814d69c3f5a3508baa0090b0bc4cb8ba02aa73374e251e319",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "GaussianFoundations.Points.HardExampleExists",
+        "GaussianFoundations.Points.PointsAreZeros",
+        "GaussianFoundations.Points.ZerosArePoints",
+        "MainClauses.ArithmeticGeometry.Zeros.PresentationsExist"
+      ],
+      "body_qualified_name_candidates": [
+        "GaussianFoundations.Points.main",
+        "MainClauses.ArithmeticGeometry.Zeros.presentationsExist_holds"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.shtukas_definition",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37755,
+          37755
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37755-L37755"
+      },
+      "solution": {
+        "path": "Results/Definitions.lean",
+        "lines": [
+          62,
+          63
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Definitions.lean#L62-L63"
+      },
+      "signature_sha256": "3e2f15bd5aa6d7fa9ff2bfcface33e090797316090a358daafb1b2830a690408",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "AbelianMotives.Base",
+        "AbelianMotives.Shtukas",
+        "B.R.curve",
+        "B.R.curve.square.thin.NeBot",
+        "GaussianFoundations.Crossings.κ_spec"
+      ],
+      "body_qualified_name_candidates": [
+        "AbelianMotives.shtukas",
+        "B.R.curve",
+        "GaussianFoundations.Crossings.κ_spec"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.periodRings",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37757,
+          37757
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37757-L37757"
+      },
+      "solution": {
+        "path": "Results/Definitions.lean",
+        "lines": [
+          65,
+          65
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Definitions.lean#L65-L65"
+      },
+      "signature_sha256": "b3e20376be966f43560ed88d8592d0c0355c5a654d81bd212d44f0b1b279ccec",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.Ring.Functors",
+        "MainClauses.ArithmeticGeometry.Ring.Rings"
+      ],
+      "body_qualified_name_candidates": [
+        "MainClauses.ArithmeticGeometry.Ring.functors",
+        "MainClauses.ArithmeticGeometry.Ring.rings"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.arthurForm",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37770,
+          37773
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37770-L37773"
+      },
+      "solution": {
+        "path": "Results/Beyond.lean",
+        "lines": [
+          9,
+          13
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Beyond.lean#L9-L13"
+      },
+      "signature_sha256": "9c13aa770c494ee75dfbc23d99306f817c9289570a6a799cea0ac10f15eae162",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "ArthurParameters.ArthurRamanujanSplitReductive",
+        "ArthurParameters.Cartan",
+        "ArthurParameters.Chevalley",
+        "ArthurParameters.DualLieAlgebra.exists_dual",
+        "G.InSpectrum",
+        "IsDedekindDomain.HeightOneSpectrum",
+        "NumberField.RingOfIntegers",
+        "SectionsAndComplements.Close.SplitReductiveGroups.Result"
+      ],
+      "body_qualified_name_candidates": [
+        "ArthurParameters.DualLieAlgebra.exists_dual",
+        "ArthurParameters.ramanujan_conjecture_arthur_form",
+        "C.standard",
+        "G.inSpectrum_of_tempered",
+        "SectionsAndComplements.Close.SplitReductiveGroups.result"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    },
+    {
+      "name": "Results.genericTempered",
+      "challenge": {
+        "path": "Challenge.lean",
+        "lines": [
+          37775,
+          37775
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L37775-L37775"
+      },
+      "solution": {
+        "path": "Results/Beyond.lean",
+        "lines": [
+          15,
+          15
+        ],
+        "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Beyond.lean#L15-L15"
+      },
+      "signature_sha256": "2884f15f02a4f439ec5195b61598e91a4be32a27463bfd51c7bd2e1ab2cdc149",
+      "signature_source_match": true,
+      "challenge_placeholder": true,
+      "solution_literal_placeholder": false,
+      "explicit_mathlib_rh_anchor": false,
+      "signature_qualified_name_candidates": [
+        "ArthurParameters.GenericIwahoriTemperedness"
+      ],
+      "body_qualified_name_candidates": [
+        "ArthurParameters.generic_tempered_of_iwahori_fixed"
+      ],
+      "headline_reference_candidates": [],
+      "semantic_alignment": "not audited",
+      "kernel_replay": "not performed by atlas"
+    }
+  ]
+}

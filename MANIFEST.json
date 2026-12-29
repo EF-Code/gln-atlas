@@ -1,0 +1,42 @@
+{
+  "README.md": {
+    "bytes": 3171,
+    "sha256": "0a35a57614ac2501331203d7a6557f63b8877612d2145b31c5ebfb86a82243b6"
+  },
+  "LICENSE": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "RH_CASE_STUDY.md": {
+    "bytes": 3777,
+    "sha256": "aa16ad27f8681c17ef59f67ee14161a00b4ec01c4d16e1e1475ce535cea733fe"
+  },
+  "atlas.py": {
+    "bytes": 7068,
+    "sha256": "4433bd61f24fdf2fc03ab1ef06c53fe4d612e56965560d0ea1d232b9bb7d6cde"
+  },
+  "fetch_sources.py": {
+    "bytes": 1008,
+    "sha256": "421124f3bcf864faa7f7beb96fcdf9065ae68808092728dc0de32530bd307bed"
+  },
+  "tests/test_atlas.py": {
+    "bytes": 2408,
+    "sha256": "4cf556a8c8a228fac33ea449088300d573c2177db3e4a1f961381fdc44082fc8"
+  },
+  "generated/ATLAS.md": {
+    "bytes": 9575,
+    "sha256": "c2b35168843b288d7ef15a83203bfe46efc3f928beac789a207152e374d48254"
+  },
+  "generated/atlas.json": {
+    "bytes": 62787,
+    "sha256": "53ed84ad07fd21a4ac268de1987558f9538bd5cfb1d186dffdb5268aba52c043"
+  },
+  "audit.log": {
+    "bytes": 832,
+    "sha256": "39a077372d60388db4ffb4415250f3e24ca1ac77d9515b7277c9c1bbb69a8baa"
+  },
+  ".gitignore": {
+    "bytes": 33,
+    "sha256": "92675bc5e650428ef3039d28edada6e1451dc3c76c2ad25337307f376d1ad41e"
+  }
+}
